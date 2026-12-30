@@ -1,10 +1,9 @@
 # MaxQ Python API library
 
-Python SDK for agent trajectories. Python 3.10+, standard library only.
+Python SDK for MaxQ, the database for agent traces. Python 3.10+, standard library only.
 
 ```sh
-# From the repository root
-python -m pip install .
+python -m pip install git+https://github.com/maxqueryai/maxq-python
 ```
 
 ### find a failed run
