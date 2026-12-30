@@ -53,7 +53,7 @@ class MaxQ(MaxQClient):
 
 @dataclass(frozen=True)
 class Corpus:
-    """A collection of trajectories on one MaxQ client."""
+    """A collection of agent traces on one MaxQ client."""
 
     _client: MaxQClient
     name: str
@@ -117,7 +117,7 @@ class Corpus:
 
 @dataclass(frozen=True)
 class Run:
-    """A reference to one saved trajectory."""
+    """A reference to one saved trace."""
 
     corpus: Corpus
     id: str
