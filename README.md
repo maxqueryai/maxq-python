@@ -1,5 +1,7 @@
 # MaxQ Python API library
 
+> **Older SDK generation.** The current Python SDK is served by each MaxQ server at `/v1/sdk/python` (with `MaxQClient`, `AgentSession`, `maxq.capture` and `maxq.sync`). Agent integrations use `@maxqdb/cli` and `@maxqdb/mcp` from `maxqueryai/maxq-agent`. This package is an older snapshot and is not the onboarding path; do not start a new MaxQ integration from it.
+
 Python SDK for MaxQ, the database for agent traces. Python 3.10+, standard library only.
 
 ```sh
